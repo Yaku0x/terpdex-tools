@@ -1,0 +1,63 @@
+<!doctype html>
+<!-- Terpdex tools. Copyright (C) 2026 Yaku. Licensed under the GNU AGPL v3 or later, see LICENSE. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tools for growers and breeders | Terpdex</title>
+<meta name="description" content="Free tools for growers and breeders: check whether a name is taken or too close to one on record, see every strain on record from a cross, and find out which evidence would move a strain up.">
+<script>if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Geist:wght@400..700&family=Martian+Mono:wght@400..600&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+<section class="page on" id="p-growers" aria-label="Tools for growers and breeders"><div class="wrap">
+  <div class="gx-hero">
+    <div class="shh-t"><span class="px">Tools for growers and breeders · free, no account needed</span><h1>Name it, cross it, <em>prove it.</em></h1>
+      <p>For breeders naming a new line and for someone crossing two plants at home. Check a name before it goes on a packet, see whether a cross has been documented before, and follow what would get your strain indexed. Names, parents and evidence. Never how to grow.</p>
+      <div class="shh-cta"><a class="shbtn" href="#gr-name" data-shgo="gr-name">Check a name</a><a class="shbtn shg" href="#gr-cross" data-shgo="gr-cross">Look up a cross</a><a class="shbtn shg" href="#gr-path" data-shgo="gr-path">Follow my strain</a></div></div>
+    <div class="gx-ped" id="grboard" aria-label="The most documented cross on record"></div>
+  </div>
+  <div class="gx-promise"><span><b>We confirm</b> names, parents and what the archive holds on a strain.</span><span><b>We never tell</b> you how to grow.</span><span><b>We never name</b> a grower, a breeder or a source.</span></div>
+
+  <section class="gx-sec" id="gr-name" aria-labelledby="gr-name-h">
+    <div class="gx-h"><span class="gx-n">01</span><div><span class="px">Before it goes on a packet</span><h2 id="gr-name-h">Name check</h2><p>Is the name taken, or so close to one that menus and customers would mix them up?</p></div></div>
+    <div class="gx-name">
+      <div class="gx-pk"><div class="gx-pack" id="grn-pack"><span class="flap"></span><span class="hole"></span><span class="brand">your line</span><input id="grn-q" type="text" placeholder="Name your strain" autocomplete="off" spellcheck="false" aria-label="The name you have in mind"><span class="cross" id="grn-cross">parent × parent</span><span class="foot">Terpdex Archive · name check</span><span class="stamp" id="grn-stamp" hidden></span></div>
+        <div class="gx-try" id="grn-try"></div></div>
+      <div class="gx-nout" id="grn-out"></div>
+    </div>
+  </section>
+
+  <section class="gx-sec" id="gr-cross" aria-labelledby="gr-cross-h">
+    <div class="gx-h"><span class="gx-n">02</span><div><span class="px">Before you cross</span><h2 id="gr-cross-h">Has this cross been made?</h2><p>Hang two parents on the chart. Everything documented from that cross grows out below.</p></div></div>
+    <div class="gx-chart">
+      <div class="gx-par"><div class="gx-tag in"><span class="hole"></span><span class="lb">mother</span><input id="grx-a" type="text" placeholder="first parent" autocomplete="off" spellcheck="false" aria-label="First parent"><div class="grx-s" id="grx-sa"></div></div>
+        <span class="gx-x">×</span>
+        <div class="gx-tag in"><span class="hole"></span><span class="lb">father</span><input id="grx-b" type="text" placeholder="second parent" autocomplete="off" spellcheck="false" aria-label="Second parent"><div class="grx-s" id="grx-sb"></div></div></div>
+      <div class="gx-cout" id="grx-out"></div>
+    </div>
+  </section>
+
+  <section class="gx-sec" id="gr-path" aria-labelledby="gr-path-h">
+    <div class="gx-h"><span class="gx-n">03</span><div><span class="px">Your strain in the archive</span><h2 id="gr-path-h">Path to indexed</h2><p>Every strain starts as a name. Watch where yours stands, and what would help it grow up the archive.</p></div></div>
+    <div class="gx-path">
+      <div class="gx-pin"><label class="gx-field"><input id="grp-q" type="text" placeholder="Your strain" autocomplete="off" spellcheck="false" aria-label="Your strain"></label><div class="gx-plist" id="grp-list"></div><div class="gx-try" id="grp-try"></div></div>
+      <div class="gx-pout" id="grp-out"></div>
+    </div>
+  </section>
+
+  <section class="gx-sec" id="gr-send" aria-labelledby="gr-send-h">
+    <div class="gx-h"><span class="gx-n">04</span><div><span class="px">Help a strain get indexed</span><h2 id="gr-send-h">Send evidence</h2><p>Help your strain get indexed, and help the archive. What counts, and what each piece proves.</p></div></div>
+    <div class="gx-env">
+      <div class="gx-e"><span class="flap"></span><span class="px">Seed pack or catalogue</span><b>Names its parents</b><p>A pack or catalogue page that names the strain and its parents counts as an independent place.</p><em>photo or scan</em></div>
+      <div class="gx-e"><span class="flap"></span><span class="px">Breeding notes</span><b>Shows the cross</b><p>Your own records of the cross, the year and the line. They help with parents; on their own they do not confirm a type.</p><em>notes or a document</em></div>
+      <div class="gx-e"><span class="flap"></span><span class="px">Lab report</span><b>Settles the type</b><p>The fastest way to a confirmed type. We read it and publish it redacted, never as you sent it.</p><em>PDF</em></div>
+    </div>
+    <div class="shdata"><b>Our promise on data.</b> You are never named in public, and nothing we share can point to you. What you send is read by the team and published redacted.</div>
+  </section>
+</div></section>
+<script type="module" src="js/growers.js"></script>
+</body>
+</html>

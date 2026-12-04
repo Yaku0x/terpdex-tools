@@ -1,0 +1,58 @@
+<!doctype html>
+<!-- Terpdex tools. Copyright (C) 2026 Yaku. Licensed under the GNU AGPL v3 or later, see LICENSE. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tools for shops | Terpdex</title>
+<meta name="description" content="Free tools for shops: check a strain name and get the official name, its type on five steps and a menu line to copy, or paste a menu and get it back proofread.">
+<script>if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.dataset.theme='dark'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Geist:wght@400..700&family=Martian+Mono:wght@400..600&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="css/tools.css">
+</head>
+<body>
+<section class="page on" id="p-shops" aria-label="Tools for shops"><div class="wrap">
+  <div class="shhero2">
+    <div class="shh-t"><span class="px">Tools for shops · free, no account needed</span><h1>Your menu, <em>checked.</em></h1>
+      <p>A new strain came in, or a supplier sent a nickname? Check it against <span id="shk-n">…</span> names: the official name, its type on five steps, its parents, and a menu line ready to copy. Facts only. How a strain feels is between your customer and the plant.</p>
+      <div class="shh-cta"><a class="shbtn" href="#sh-ck" data-shgo="sh-ck">Check a strain</a><a class="shbtn shg" href="#sh-mc" data-shgo="sh-mc">Proofread my menu</a></div></div>
+    <div class="shboard" id="shboard" aria-label="A menu being corrected, an example"></div>
+  </div>
+  <div class="shpromise"><span><b>We confirm</b> names, aliases, types, parents and where a strain stands in the archive.</span><span><b>We never say</b> anything about effects, taste, strength or medical use. That is personal, and not ours to judge.</span><span><b>We never name</b> a shop, a source or a person.</span></div>
+
+  <section class="shsec" aria-labelledby="sh-ck">
+    <div class="shsec-h"><div><span class="rvn" data-n="01">A strain just came in</span><h2 id="sh-ck">Strain checker</h2><p class="rvq">What is this strain, and how do I put it on my menu?</p></div></div>
+    <div class="shk" id="shk">
+      <div class="shk-l">
+        <label class="shk-q"><svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="7" cy="7" r="5"/><path d="M11 11l3.5 3.5"/></svg><input id="shk-q" type="search" placeholder="Type the name on the label" aria-label="Strain name" autocomplete="off" spellcheck="false"></label>
+        <div class="shk-hint">Nickname, alias or misspelling: all work. <kbd>↑</kbd><kbd>↓</kbd> <kbd>↵</kbd></div>
+        <div class="shk-list" id="shk-list" role="listbox" aria-label="Matches"></div>
+        <div class="shk-try" id="shk-try"></div>
+      </div>
+      <div class="shk-r" id="shk-r" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="shsec" aria-labelledby="sh-mc">
+    <div class="shsec-h"><div><span class="rvn" data-n="02">The whole menu at once</span><h2 id="sh-mc">Menu check</h2><p class="rvq">Which names and types on my menu should I fix?</p></div></div>
+    <div class="shp" id="shp">
+      <div class="shp-in" id="shp-in"><div class="shp-ih"><b>Paste your menu</b><span>One strain per line, as it is on your menu or till. Prices, weights and your own type labels can stay; we read around them.</span></div>
+        <textarea id="shm-t" spellcheck="false" placeholder="Blue Dream · Sativa · 45&#10;GSC - Hybrid&#10;Northen Lights (Indica)"></textarea>
+        <div class="shm-act"><button type="button" class="shbtn" id="shm-go">Proofread my menu</button><button type="button" class="shlink" id="shm-sample">Try a sample menu</button></div></div>
+      <div class="shp-out" id="shm-out" hidden></div>
+    </div>
+  </section>
+
+  <section class="shsec" aria-labelledby="sh-five">
+    <div class="shsec-h"><div><span class="rvn" data-n="03">For your menu board</span><h2 id="sh-five">Five types, not three</h2><p class="rvq">Why "leaning" helps your customers.</p></div></div>
+    <div class="shfive">
+      <div class="shmap" id="shmap"></div>
+      <div class="shlegend" id="shlegend"></div>
+    </div>
+  </section>
+
+</div></section>
+<script type="module" src="js/shops.js"></script>
+</body>
+</html>
